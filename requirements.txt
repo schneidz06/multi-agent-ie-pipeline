@@ -1,0 +1,5 @@
+# Package names from the original Colab setup; historical versions were not recorded.
+google-genai
+anthropic
+openai
+fpdf2

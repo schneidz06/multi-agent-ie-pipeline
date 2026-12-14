@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository release and its accompanying manuscript when available."
+title: "Role-Specialized Multi-Agent Scientific Information Extraction Pipeline"
+type: software
+authors:
+  - family-names: Schneider
+    given-names: Luke
+  - family-names: Liu
+    given-names: Yongtao
+  - family-names: Gong
+    given-names: Jiawei
+version: "1.0.0"
+keywords:
+  - scientific information extraction
+  - large language models
+  - materials science
+  - multi-agent systems
